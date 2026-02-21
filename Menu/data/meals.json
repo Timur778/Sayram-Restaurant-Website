@@ -1,0 +1,2398 @@
+[
+  {
+    "id": 1,
+    "name": "Hot and Spicy",
+    "desc": "Traditional Turkish flatbread served with a bold and spicy dip.",
+    "price": 11.5,
+    "image": "Assets/meals/hot-and-spicy.jpg",
+    "category": "side-dishes",
+    "branches": ["southbank"],
+    "type": "cold",
+    "badgeType": null,
+    "spiceOptions": ["mild", "hot"],
+    "details": {
+      "meat": "Vegetarian",
+      "allergens": "Gluten, Dairy",
+      "calories": "320 kcal"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Cacik",
+    "desc": "Refreshing yogurt dip with cucumber and herbs, served with bread.",
+    "price": 11.5,
+    "image": "Assets/meals/cacik.jpg",
+    "category": "side-dishes",
+    "branches": ["southbank"],
+    "type": "cold",
+    "badgeType": null,
+    "spiceOptions": [],
+    "details": {
+      "meat": "Vegetarian",
+      "allergens": "Dairy, Gluten",
+      "calories": "280 kcal"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Pink Sultan",
+    "desc": "Creamy beetroot yogurt dip with a light garlic touch.",
+    "price": 11.5,
+    "image": "Assets/meals/pink-sultan.jpg",
+    "category": "side-dishes",
+    "branches": ["southbank"],
+    "type": "cold",
+    "badgeType": null,
+    "spiceOptions": [],
+    "details": {
+      "meat": "Vegetarian",
+      "allergens": "Dairy, Gluten",
+      "calories": "300 kcal"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Red Hummus",
+    "desc": "Classic hummus blended with roasted red capsicum and olive oil.",
+    "price": 11.5,
+    "image": "Assets/meals/red-hummus.jpg",
+    "category": "side-dishes",
+    "branches": ["southbank"],
+    "type": "cold",
+    "badgeType": null,
+    "spiceOptions": [],
+    "details": {
+      "meat": "Vegetarian",
+      "allergens": "Sesame, Gluten",
+      "calories": "310 kcal"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Mix Dips",
+    "desc": "A combination platter of assorted Turkish dips served with bread.",
+    "price": 24,
+    "image": "Assets/meals/mix-dips.jpg",
+    "category": "side-dishes",
+    "branches": ["southbank"],
+    "type": "cold",
+    "badgeType": "POPULAR",
+    "spiceOptions": [],
+    "details": {
+      "meat": "Vegetarian",
+      "allergens": "Gluten, Dairy, Sesame",
+      "calories": "850 kcal"
+    }
+  },
+  {
+    "id": 6,
+    "name": "Turkish Plain Bread",
+    "desc": "Freshly baked traditional Turkish flatbread.",
+    "price": 6,
+    "image": "Assets/meals/turkish-plain-bread.jpg",
+    "category": "side-dishes",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": null,
+    "spiceOptions": [],
+    "details": {
+      "meat": "Vegetarian",
+      "allergens": "Gluten",
+      "calories": "260 kcal"
+    }
+  },
+  {
+    "id": 7,
+    "name": "Turkish Cheese Bread",
+    "desc": "Warm Turkish bread topped with melted cheese.",
+    "price": 9,
+    "image": "Assets/meals/turkish-cheese-bread.jpg",
+    "category": "side-dishes",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": null,
+    "spiceOptions": [],
+    "details": {
+      "meat": "Vegetarian",
+      "allergens": "Gluten, Dairy",
+      "calories": "420 kcal"
+    }
+  },
+  {
+    "id": 8,
+    "name": "Turkish Garlic Bread",
+    "desc": "Oven-baked Turkish bread brushed with garlic butter.",
+    "price": 8,
+    "image": "Assets/meals/turkish-garlic-bread.jpg",
+    "category": "side-dishes",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": null,
+    "spiceOptions": [],
+    "details": {
+      "meat": "Vegetarian",
+      "allergens": "Gluten, Dairy",
+      "calories": "390 kcal"
+    }
+  },
+  {
+    "id": 9,
+    "name": "Oxtail Kordakh",
+    "desc": "Slow-braised oxtail cooked in rich spices and traditional Xinjiang style sauce.",
+    "price": 68,
+    "image": "Assets/meals/oxtail-kordakh.jpg",
+    "category": "signature",
+    "branches": ["southbank","sunnybank"],
+    "type": "hot",
+    "badgeType": "CHEF_SPECIAL",
+    "spiceOptions": ["mild", "medium", "hot"],
+    "details": {
+      "meat": "Beef (Oxtail)",
+      "allergens": "Gluten",
+      "calories": "950 kcal"
+    }
+  },
+  {
+    "id": 10,
+    "name": "Kawap Serik Ash",
+    "desc": "Traditional stir-fried noodles topped with grilled kawap-style meat and vegetables.",
+    "price": 32,
+    "image": "Assets/meals/kawap-serik-ash.jpg",
+    "category": "signature",
+    "branches": ["southbank","sunnybank"],
+    "type": "hot",
+    "badgeType": null,
+    "spiceOptions": ["mild", "medium", "hot"],
+    "details": {
+      "meat": "Lamb",
+      "allergens": "Gluten",
+      "calories": "780 kcal"
+    }
+  },
+  {
+    "id": 11,
+    "name": "Spicy Chicken Potato Stew with Flat Noodles",
+    "desc": "Hearty chicken and potato stew cooked with handmade flat noodles in a spicy sauce.",
+    "price": 36,
+    "image": "Assets/meals/chicken-potato-stew.jpg",
+    "category": "signature",
+    "branches": ["southbank","sunnybank"],
+    "type": "hot",
+    "badgeType": "BESTSELLER",
+    "spiceOptions": ["medium", "hot", "very-hot"],
+    "details": {
+      "meat": "Chicken",
+      "allergens": "Gluten",
+      "calories": "890 kcal"
+    }
+  },
+  {
+    "id": 12,
+    "name": "Xinjiang Dry Chilli Chicken",
+    "desc": "Crispy chicken stir-fried with dried chillies and aromatic spices.",
+    "price": 48,
+    "image": "Assets/meals/xinjiang-dry-chilli-chicken.jpg",
+    "category": "signature",
+    "branches": ["southbank","sunnybank"],
+    "type": "hot",
+    "badgeType": "SPICY",
+    "spiceOptions": ["medium", "hot", "very-hot"],
+    "details": {
+      "meat": "Chicken",
+      "allergens": "Gluten",
+      "calories": "920 kcal"
+    }
+  },
+  {
+    "id": 13,
+    "name": "Xinjiang Stewed Lamb Ribs",
+    "desc": "Tender lamb ribs slow-cooked in traditional spices and rich sauce.",
+    "price": 39.5,
+    "image": "Assets/meals/xinjiang-stewed-lamb-ribs.jpg",
+    "category": "signature",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": null,
+    "spiceOptions": ["mild", "medium", "hot"],
+    "details": {
+      "meat": "Lamb",
+      "allergens": null,
+      "calories": "980 kcal"
+    }
+  },
+  {
+    "id": 14,
+    "name": "Xinjiang-Style Braised Lamb with Naan",
+    "desc": "Braised lamb served with traditional naan bread and house spices.",
+    "price": 48,
+    "image": "Assets/meals/braised-lamb-naan.jpg",
+    "category": "signature",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": "SOLD_OUT",
+    "spiceOptions": ["mild", "medium"],
+    "details": {
+      "meat": "Lamb",
+      "allergens": "Gluten",
+      "calories": "1020 kcal"
+    }
+  },
+  {
+    "id": 15,
+    "name": "Dry Stir Fried Prawns and Chips",
+    "desc": "Crispy prawns stir-fried with spices, served with seasoned chips.",
+    "price": 42,
+    "image": "Assets/meals/dry-stir-fried-prawns.jpg",
+    "category": "signature",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": null,
+    "spiceOptions": ["mild", "medium", "hot"],
+    "details": {
+      "meat": "Prawns",
+      "allergens": "Shellfish",
+      "calories": "870 kcal"
+    }
+  },
+  {
+    "id": 16,
+    "name": "Sayram Special Kawap Noodle",
+    "desc": "House special kawap meat served over stir-fried noodles with signature spices.",
+    "price": 48,
+    "image": "Assets/meals/special-cumin-lamb-flat-noodles.jpg",
+    "category": "signature",
+    "branches": ["southbank","sunnybank"],
+    "type": "hot",
+    "badgeType": "SIGNATURE",
+    "spiceOptions": ["mild", "medium", "hot"],
+    "details": {
+      "meat": "Lamb",
+      "allergens": "Gluten",
+      "calories": "950 kcal"
+    }
+  },
+  {
+    "id": 17,
+    "name": "Atux Laghman with Piter Manta",
+    "desc": "Hand-pulled noodles topped with stir-fried lamb and vegetables, served with a soft steamed manta on the side.",
+    "price": 18.9,
+    "image": "Assets/meals/atux-laghman-with-piter-munta.jpg",
+    "category": "laghman",
+    "branches": ["southbank","sunnybank"],
+    "type": "hot",
+    "badgeType": "CHEF'S CHOICE",
+    "spiceOptions": ["non-spicy", "mild", "hot", "very-hot"],
+    "details": {
+      "meat": "Lamb",
+      "allergens": "Wheat (gluten), Sesame, Soy",
+      "calories": "720 kcal"
+    }
+  },
+  {
+    "id": 18,
+    "name": "Bean & Eggplant Laghman",
+    "desc": "Rich eggplant and green beans cooked in a savory sauce over hand-pulled noodles.",
+    "price": 16.9,
+    "image": "Assets/meals/bean-eggplant-laghman.jpg",
+    "category": "laghman",
+    "branches": ["southbank","sunnybank"],
+    "type": "hot",
+    "badgeType": "VEG-FRIENDLY",
+    "spiceOptions": ["non-spicy", "mild", "hot"],
+    "details": {
+      "meat": "None",
+      "allergens": "Wheat (gluten), Soy",
+      "calories": "610 kcal"
+    }
+  },
+  {
+    "id": 19,
+    "name": "Chives Laghman",
+    "desc": "Hand-pulled noodles with fragrant chives, peppers, and a savory sauce that stays light but addictive.",
+    "price": 16.5,
+    "image": "Assets/meals/chives-laghman.jpg",
+    "category": "laghman",
+    "branches": ["southbank","sunnybank"],
+    "type": "hot",
+    "badgeType": "NEW",
+    "spiceOptions": ["non-spicy", "mild", "hot"],
+    "details": {
+      "meat": "Beef",
+      "allergens": "Wheat (gluten), Soy",
+      "calories": "660 kcal"
+    }
+  },
+  {
+    "id": 20,
+    "name": "Kawap Laghman",
+    "desc": "Stir-fried noodles with grilled-style beef strips and capsicum.",
+    "price": 30,
+    "image": "Assets/meals/cumin-laghman.jpg",
+    "category": "laghman",
+    "branches": ["southbank","sunnybank"],
+    "type": "hot",
+    "badgeType": null,
+    "spiceOptions": ["non-spicy", "mild", "hot"],
+    "details": {
+      "meat": "Beef",
+      "allergens": "Gluten",
+      "calories": "820 kcal"
+    }
+  },
+  {
+    "id": 21,
+    "name": "Goyru Laghman",
+    "desc": "Classic goyru-style stir-fry topping with vegetables and savory sauce over hand-pulled noodles.",
+    "price": 17.9,
+    "image": "Assets/meals/goyru-laghman.jpg",
+    "category": "laghman",
+    "branches": ["southbank","sunnybank"],
+    "type": "hot",
+    "badgeType": "CLASSIC",
+    "spiceOptions": ["non-spicy", "mild", "hot"],
+    "details": {
+      "meat": "Beef",
+      "allergens": "Wheat (gluten), Soy",
+      "calories": "700 kcal"
+    }
+  },
+  {
+    "id": 22,
+    "name": "Green Chilli Laghman",
+    "desc": "Fresh green chili heat with crisp vegetables and hand-pulled noodles for a clean, sharp spice.",
+    "price": 17.5,
+    "image": "Assets/meals/green-chilli-laghman.jpg",
+    "category": "laghman",
+    "branches": ["southbank","sunnybank"],
+    "type": "hot",
+    "badgeType": "SPICY",
+    "spiceOptions": ["mild", "hot", "very-hot", "extra-hot"],
+    "details": {
+      "meat": "Beef",
+      "allergens": "Wheat (gluten), Soy",
+      "calories": "690 kcal"
+    }
+  },
+  {
+    "id": 23,
+    "name": "Home Style Laghman",
+    "desc": "Balanced, comforting flavors with hand-pulled noodles, vegetables, and a home-style sauce.",
+    "price": 16.9,
+    "image": "Assets/meals/home-style-laghman.jpg",
+    "category": "laghman",
+    "branches": ["southbank","sunnybank"],
+    "type": "hot",
+    "badgeType": "COMFORT",
+    "spiceOptions": ["non-spicy", "mild", "hot"],
+    "details": {
+      "meat": "Chicken",
+      "allergens": "Wheat (gluten), Soy",
+      "calories": "650 kcal"
+    }
+  },
+  {
+    "id": 24,
+    "name": "Minced Laghman",
+    "desc": "Hand-pulled noodles topped with minced meat sauce and vegetables for a rich, hearty finish.",
+    "price": 17.9,
+    "image": "Assets/meals/minced-laghman.jpg",
+    "category": "laghman",
+    "branches": ["southbank","sunnybank"],
+    "type": "hot",
+    "badgeType": "CLASSIC",
+    "spiceOptions": ["non-spicy", "mild", "hot"],
+    "details": {
+      "meat": "Beef",
+      "allergens": "Wheat (gluten), Soy",
+      "calories": "740 kcal"
+    }
+  },
+  {
+    "id": 25,
+    "name": "Shredded Potato Laghman",
+    "desc": "Hand-pulled noodles with shredded potato, peppers, and a savory sauce—simple and satisfying.",
+    "price": 16.9,
+    "image": "Assets/meals/shredded-potato-laghman.jpg",
+    "category": "laghman",
+    "branches": ["sunnybank"],
+    "type": "hot",
+    "badgeType": "VEG_FRIENDLY",
+    "spiceOptions": ["non-spicy", "mild", "hot"],
+    "details": {
+      "meat": "None",
+      "allergens": "Wheat (gluten), Soy",
+      "calories": "630 kcal"
+    }
+  },
+  {
+    "id": 26,
+    "name": "Special Dry Chilli Laghman",
+    "desc": "Dry-style laghman with chili-forward seasoning, vegetables, and hand-pulled noodles.",
+    "price": 18.5,
+    "image": "Assets/meals/special-dry-chilli-laghman.jpg",
+    "category": "laghman",
+    "branches": ["southbank","sunnybank"],
+    "type": "hot",
+    "badgeType": "SPICY",
+    "spiceOptions": ["hot", "very-hot", "extra-hot"],
+    "details": {
+      "meat": "Beef",
+      "allergens": "Wheat (gluten), Soy, Sesame",
+      "calories": "770 kcal"
+    }
+  },
+  {
+    "id": 27,
+    "name": "Tomato Chilli Eggs Noodle",
+    "desc": "Noodles topped with tomato-chili egg sauce—comforting, tangy, and gently spicy.",
+    "price": 15.9,
+    "image": "Assets/meals/tomato-chilli-eggs-noodle.jpg",
+    "category": "noodles",
+    "branches": ["southbank","sunnybank"],
+    "type": "hot",
+    "badgeType": "COMFORT",
+    "spiceOptions": ["non-spicy", "mild", "hot"],
+    "details": {
+      "meat": "None",
+      "allergens": "Wheat (gluten), Egg, Soy",
+      "calories": "640 kcal"
+    }
+  },
+  {
+    "id": 28,
+    "name": "Dry Spicy Noodle",
+    "desc": "Hand-pulled noodles stir-fried in aromatic chili oil with vegetables and sliced beef.",
+    "price": 28,
+    "image": "Assets/meals/dry-spicy-noodles.jpg",
+    "category": "fried-noodles",
+    "branches": ["southbank","sunnybank"],
+    "type": "hot",
+    "badgeType": "SPICY",
+    "spiceOptions": ["mild", "hot", "very-hot"],
+    "details": {
+      "meat": "Beef",
+      "allergens": "Gluten",
+      "calories": "820 kcal"
+    }
+  },
+  {
+    "id": 29,
+    "name": "Dry Spicy Flat Noodles",
+    "desc": "Wide flat noodles tossed with beef and vegetables in rich dry chili sauce.",
+    "price": 28,
+    "image": "Assets/meals/dry-spicy-noodles.jpg",
+    "category": "fried-noodles",
+    "branches": ["southbank","sunnybank"],
+    "type": "hot",
+    "badgeType": null,
+    "spiceOptions": ["mild", "hot", "very-hot"],
+    "details": {
+      "meat": "Beef",
+      "allergens": "Gluten",
+      "calories": "840 kcal"
+    }
+  },
+  {
+    "id": 30,
+    "name": "Fried Meat Noodle",
+    "desc": "Classic stir-fried noodles with sliced beef and seasonal vegetables.",
+    "price": 28,
+    "image": "Assets/meals/fried-meat-noodles.jpg",
+    "category": "fried-noodles",
+    "branches": ["southbank","sunnybank"],
+    "type": "hot",
+    "badgeType": "POPULAR",
+    "spiceOptions": ["non-spicy", "mild", "hot"],
+    "details": {
+      "meat": "Beef",
+      "allergens": "Gluten",
+      "calories": "800 kcal"
+    }
+  },
+  {
+    "id": 31,
+    "name": "Diced Noodle",
+    "desc": "Stir-fried diced noodles with beef cubes and vegetables in savory sauce.",
+    "price": 28,
+    "image": "Assets/meals/diced-noodle.jpg",
+    "category": "fried-noodles",
+    "branches": ["southbank","sunnybank"],
+    "type": "hot",
+    "badgeType": null,
+    "spiceOptions": ["non-spicy", "mild", "hot"],
+    "details": {
+      "meat": "Beef",
+      "allergens": "Gluten",
+      "calories": "830 kcal"
+    }
+  },
+  {
+    "id": 32,
+    "name": "Chicken Spicy Fried Rice Noodle",
+    "desc": "Spicy stir-fried rice noodles with chicken and fresh chili.",
+    "price": 22,
+    "image": "Assets/meals/chicken-spicy-fried-rice-noodle.jpg",
+    "category": "rice-noodles",
+    "branches": ["southbank","sunnybank"],
+    "type": "hot",
+    "badgeType": "SPICY",
+    "spiceOptions": ["mild", "hot", "very-hot"],
+    "details": {
+      "meat": "Chicken",
+      "allergens": "None",
+      "calories": "760 kcal"
+    }
+  },
+  {
+    "id": 33,
+    "name": "Beef Spicy Fried Rice Noodle",
+    "desc": "Rice noodles stir-fried with beef and chili in bold spicy sauce.",
+    "price": 22,
+    "image": "Assets/meals/beef-spicy-fried-rice-noodle.jpg",
+    "category": "rice-noodles",
+    "branches": ["southbank","sunnybank"],
+    "type": "hot",
+    "badgeType": "SPICY",
+    "spiceOptions": ["mild", "hot", "very-hot"],
+    "details": {
+      "meat": "Beef",
+      "allergens": "None",
+      "calories": "790 kcal"
+    }
+  },
+  {
+    "id": 34,
+    "name": "Sayram Family Platters",
+    "desc": "A generous selection of grilled meats, rice, salads, and traditional sides designed for sharing.",
+    "price": 79.5,
+    "image": "Assets/meals/sayram-family-platters.jpg",
+    "category": "sayram-favorite",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": "BESTSELLER",
+    "spiceOptions": ["non-spicy", "mild"],
+    "details": {
+      "meat": "Mixed (Lamb, Chicken, Beef)",
+      "allergens": "Gluten",
+      "calories": "3200 kcal (shared)"
+    }
+  },
+  {
+    "id": 35,
+    "name": "Chef Platters",
+    "desc": "Premium chef’s selection platter featuring signature grilled meats, rice, and traditional accompaniments.",
+    "price": 180,
+    "image": "Assets/meals/chef-platters.jpg",
+    "category": "sayram-favorite",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": "CHEF_SPECIAL",
+    "spiceOptions": ["non-spicy", "mild", "hot"],
+    "details": {
+      "meat": "Mixed (Lamb, Chicken, Beef)",
+      "allergens": "Gluten",
+      "calories": "3500 kcal (shared)"
+    }
+  },
+  {
+    "id": 36,
+    "name": "Sayram Family Feast",
+    "desc": "Complete feast experience with multiple main dishes, sides, rice, and bread. Perfect for groups.",
+    "price": 47.5,
+    "image": "Assets/meals/family-feast.jpg",
+    "priceNote": "per person",
+    "category": "sayram-favorite",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": "GROUP_SPECIAL",
+    "spiceOptions": ["non-spicy", "mild", "hot"],
+    "details": {
+      "meat": "Mixed",
+      "allergens": "Gluten",
+      "calories": "2800 kcal (per person)"
+    }
+  },
+  {
+    "id": 37,
+    "name": "Classic Beef Noodles",
+    "desc": "Traditional beef noodle soup with tender sliced beef, rich broth, and fresh herbs.",
+    "price": 16.8,
+    "image": "Assets/meals/classic-soup.jpg",
+    "category": "noodle-soup",
+    "branches": ["southbank","sunnybank"],
+    "type": "hot",
+    "badgeType": "BESTSELLER",
+    "spiceOptions": ["non-spicy", "mild", "hot"],
+    "details": {
+      "meat": "Beef",
+      "allergens": "Gluten",
+      "calories": "650 kcal"
+    }
+  },
+  {
+    "id": 38,
+    "name": "Braised Beef Noodles",
+    "desc": "Slow-braised beef served in deep, flavorful broth with handmade noodles.",
+    "price": 18.8,
+    "image": "Assets/meals/braised-soup.jpg",
+    "category": "noodle-soup",
+    "branches": ["southbank","sunnybank"],
+    "type": "hot",
+    "badgeType": null,
+    "spiceOptions": ["non-spicy", "mild", "hot"],
+    "details": {
+      "meat": "Beef",
+      "allergens": "Gluten",
+      "calories": "720 kcal"
+    }
+  },
+  {
+    "id": 39,
+    "name": "Pickled Cabbage Beef Noodles",
+    "desc": "Beef noodle soup with tangy pickled cabbage and chili oil for balanced flavor.",
+    "price": 18.8,
+    "image": "Assets/meals/pickled-cabbage-soup.jpg",
+    "category": "noodle-soup",
+    "branches": ["southbank","sunnybank"],
+    "type": "hot",
+    "badgeType": null,
+    "spiceOptions": ["mild", "hot", "very-hot"],
+    "details": {
+      "meat": "Beef",
+      "allergens": "Gluten",
+      "calories": "700 kcal"
+    }
+  },
+  {
+    "id": 40,
+    "name": "Sichuan Mala Beef Noodles",
+    "desc": "Spicy Sichuan-style beef noodles with numbing mala chili broth.",
+    "price": 18,
+    "image": "Assets/meals/mala-soup.jpg",
+    "category": "noodle-soup",
+    "branches": ["southbank","sunnybank"],
+    "type": "hot",
+    "badgeType": "SPICY",
+    "spiceOptions": ["hot", "very-hot"],
+    "details": {
+      "meat": "Beef",
+      "allergens": "Gluten",
+      "calories": "730 kcal"
+    }
+  },
+  {
+    "id": 41,
+    "name": "Saozi Noodles",
+    "desc": "Savory minced meat noodle soup with rich traditional broth.",
+    "price": 19,
+    "image": "Assets/meals/saozi-noodle-soup.jpg",
+    "category": "noodle-soup",
+    "branches": ["southbank","sunnybank"],
+    "type": "hot",
+    "badgeType": null,
+    "spiceOptions": ["non-spicy", "mild"],
+    "details": {
+      "meat": "Minced Beef",
+      "allergens": "Gluten",
+      "calories": "680 kcal"
+    }
+  },
+  {
+    "id": 42,
+    "name": "Sichuan Dandan Noodles",
+    "desc": "Famous Sichuan noodles with minced meat, sesame paste, and chili oil broth.",
+    "price": 18,
+    "image": "Assets/meals/sichuan-dandan-noodle-soup.jpg",
+    "category": "noodle-soup",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": "POPULAR",
+    "spiceOptions": ["mild", "hot", "very-hot"],
+    "details": {
+      "meat": "Minced Beef",
+      "allergens": "Gluten, Sesame",
+      "calories": "750 kcal"
+    }
+  },
+  {
+    "id": 43,
+    "name": "Xinjiang Jelly",
+    "desc": "Refreshing Xinjiang-style mung bean jelly with garlic, vinegar and chili oil.",
+    "price": 12,
+    "image": "Assets/meals/xinjiang-jelly.jpg",
+    "category": "cold-dishes",
+    "branches": ["southbank"],
+    "type": "cold",
+    "badgeType": "VEG-FRIENDLY",
+    "spiceOptions": ["non-spicy", "mild", "hot"],
+    "details": {
+      "meat": "None",
+      "allergens": "None",
+      "calories": "320 kcal"
+    }
+  },
+  {
+    "id": 44,
+    "name": "Spiced Chicken Salad with Chilli Sauce",
+    "desc": "Tender shredded chicken mixed with aromatic spices and house chilli sauce.",
+    "price": 38,
+    "image": "Assets/meals/spiced-chicken-salad.jpg",
+    "category": "cold-dishes",
+    "branches": ["southbank"],
+    "type": "cold",
+    "badgeType": "SPICY",
+    "spiceOptions": ["mild", "hot", "very-hot"],
+    "details": {
+      "meat": "Chicken",
+      "allergens": "Sesame",
+      "calories": "650 kcal"
+    }
+  },
+  {
+    "id": 45,
+    "name": "Mala Chicken Cold Noodles",
+    "desc": "Cold noodles tossed with mala chilli oil and sliced chicken.",
+    "price": 18,
+    "image": "Assets/meals/mala-chicken-noodles.jpg",
+    "category": "cold-dishes",
+    "branches": ["southbank"],
+    "type": "cold",
+    "badgeType": "SPICY",
+    "spiceOptions": ["mild", "hot", "very-hot"],
+    "details": {
+      "meat": "Chicken",
+      "allergens": "Gluten",
+      "calories": "580 kcal"
+    }
+  },
+  {
+    "id": 46,
+    "name": "Pintoza Salad",
+    "desc": "Fresh mixed vegetable salad with light house dressing.",
+    "price": 16,
+    "image": "Assets/meals/pintoza-salad.jpg",
+    "category": "cold-dishes",
+    "branches": ["southbank"],
+    "type": "cold",
+    "badgeType": "VEG-FRIENDLY",
+    "spiceOptions": ["non-spicy"],
+    "details": {
+      "meat": "None",
+      "allergens": "None",
+      "calories": "300 kcal"
+    }
+  },
+  {
+    "id": 47,
+    "name": "Mala Shredded Chicken",
+    "desc": "Shredded chicken tossed in fragrant mala chilli oil and spices.",
+    "price": 18,
+    "image": "Assets/meals/mala-shredded-chicken.jpg",
+    "category": "cold-dishes",
+    "branches": ["southbank"],
+    "type": "cold",
+    "badgeType": "SPICY",
+    "spiceOptions": ["mild", "hot", "very-hot"],
+    "details": {
+      "meat": "Chicken",
+      "allergens": "Sesame",
+      "calories": "520 kcal"
+    }
+  },
+  {
+    "id": 48,
+    "name": "Beef Salad",
+    "desc": "Thin sliced beef mixed with fresh herbs and house dressing.",
+    "price": 18,
+    "image": "Assets/meals/beef-salad.jpg",
+    "category": "cold-dishes",
+    "branches": ["southbank"],
+    "type": "cold",
+    "badgeType": null,
+    "spiceOptions": ["non-spicy", "mild"],
+    "details": {
+      "meat": "Beef",
+      "allergens": "None",
+      "calories": "600 kcal"
+    }
+  },
+  {
+    "id": 49,
+    "name": "Roasted Chillies & Eggplant Salad",
+    "desc": "Roasted eggplant and chillies in aromatic soy-garlic dressing.",
+    "price": 18,
+    "image": "Assets/meals/eggplant-salad.jpg",
+    "category": "cold-dishes",
+    "branches": ["southbank"],
+    "type": "cold",
+    "badgeType": "VEG-FRIENDLY",
+    "spiceOptions": ["non-spicy", "mild"],
+    "details": {
+      "meat": "None",
+      "allergens": "Soy",
+      "calories": "350 kcal"
+    }
+  },
+  {
+    "id": 50,
+    "name": "Cold Spicy Beef Tripe",
+    "desc": "Sliced beef tripe served cold with chilli oil and herbs.",
+    "price": 28,
+    "image": "Assets/meals/beef-tripe.jpg",
+    "category": "cold-dishes",
+    "branches": ["southbank"],
+    "type": "cold",
+    "badgeType": "SPICY",
+    "spiceOptions": ["mild", "hot", "very-hot"],
+    "details": {
+      "meat": "Beef Tripe",
+      "allergens": "None",
+      "calories": "620 kcal"
+    }
+  },
+  {
+    "id": 51,
+    "name": "Lamb Shish Platter",
+    "desc": "Grilled lamb skewers served with rice, salad and house sauces.",
+    "price": 36,
+    "image": "Assets/meals/lamb-shish-platter.jpg",
+    "category": "charcoal-grill",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": "CHEF-CHOICE",
+    "spiceOptions": ["non-spicy", "mild"],
+    "details": {
+      "meat": "Lamb",
+      "allergens": "None",
+      "calories": "850 kcal"
+    }
+  },
+  {
+    "id": 52,
+    "name": "Chicken Shish Platter",
+    "desc": "Charcoal grilled chicken skewers with rice, salad and sauces.",
+    "price": 32,
+    "image": "Assets/meals/chicken-shish-platter.jpg",
+    "category": "charcoal-grill",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": null,
+    "spiceOptions": ["non-spicy", "mild"],
+    "details": {
+      "meat": "Chicken",
+      "allergens": "None",
+      "calories": "780 kcal"
+    }
+  },
+  {
+    "id": 53,
+    "name": "Chicken Wings Platter",
+    "desc": "Grilled chicken wings served with rice and house dips.",
+    "price": 30,
+    "image": "Assets/meals/chicken-wings-platter.jpg",
+    "category": "charcoal-grill",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": "BESTSELLER",
+    "spiceOptions": ["non-spicy", "mild", "hot"],
+    "details": {
+      "meat": "Chicken",
+      "allergens": "None",
+      "calories": "820 kcal"
+    }
+  },
+  {
+    "id": 54,
+    "name": "Lamb Shanks",
+    "desc": "Slow-cooked tender lamb shank served with rice and vegetables.",
+    "price": 36,
+    "image": "Assets/meals/lamb-shanks.jpg",
+    "category": "charcoal-grill",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": "SIGNATURE",
+    "spiceOptions": ["non-spicy", "mild"],
+    "details": {
+      "meat": "Lamb",
+      "allergens": "None",
+      "calories": "950 kcal"
+    }
+  },
+  {
+    "id": 55,
+    "name": "Chef Style Lamb Ribs Platter",
+    "desc": "Charcoal grilled lamb ribs served with rice and fresh salad.",
+    "price": 32,
+    "image": "Assets/meals/chef-style-lamb-ribs-platter.jpg",
+    "category": "charcoal-grill",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": null,
+    "spiceOptions": ["non-spicy", "mild"],
+    "details": {
+      "meat": "Lamb Ribs",
+      "allergens": "None",
+      "calories": "880 kcal"
+    }
+  },
+  {
+    "id": 56,
+    "name": "Chicken Breast Platter",
+    "desc": "Grilled chicken breast served with rice and fresh vegetables.",
+    "price": 33,
+    "image": "Assets/meals/chicken-breast-platter.jpg",
+    "category": "charcoal-grill",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": null,
+    "spiceOptions": ["non-spicy", "mild"],
+    "details": {
+      "meat": "Chicken",
+      "allergens": "None",
+      "calories": "760 kcal"
+    }
+  },
+  {
+    "id": 57,
+    "name": "Vegetarian Skewers Platter",
+    "desc": "Charcoal grilled mixed vegetables served with rice and dips.",
+    "price": 26.5,
+    "image": "Assets/meals/vegetarian-skewers-platter.jpg",
+    "category": "charcoal-grill",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": "VEG-FRIENDLY",
+    "spiceOptions": ["non-spicy"],
+    "details": {
+      "meat": "None",
+      "allergens": "None",
+      "calories": "520 kcal"
+    }
+  },
+  {
+    "id": 58,
+    "name": "Mix Grill",
+    "desc": "Combination platter of lamb, chicken and skewers with rice and salad.",
+    "price": 45.5,
+    "image": "Assets/meals/mix-grill.jpg",
+    "category": "charcoal-grill",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": "BESTSELLER",
+    "spiceOptions": ["non-spicy", "mild"],
+    "details": {
+      "meat": "Lamb & Chicken",
+      "allergens": "None",
+      "calories": "1100 kcal"
+    }
+  },
+  {
+    "id": 59,
+    "name": "Sizzling Mongolian Beef",
+    "desc": "Tender beef slices stir-fried with vegetables in Mongolian style sauce, served on a hot sizzling plate.",
+    "price": 35,
+    "image": "Assets/meals/sizzling-mongolian-beef.jpg",
+    "category": "sizzling-plate",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": "BESTSELLER",
+    "spiceOptions": ["non-spicy", "mild", "hot"],
+    "details": {
+      "meat": "Beef",
+      "allergens": "Soy",
+      "calories": "720 kcal"
+    }
+  },
+  {
+    "id": 60,
+    "name": "Sizzling Mongolian Lamb",
+    "desc": "Juicy lamb stir-fried with vegetables in Mongolian sauce, served on a sizzling plate.",
+    "price": 35,
+    "image": "Assets/meals/sizzling-mongolian-lamb.jpg",
+    "category": "sizzling-plate",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": null,
+    "spiceOptions": ["non-spicy", "mild", "hot"],
+    "details": {
+      "meat": "Lamb",
+      "allergens": "Soy",
+      "calories": "780 kcal"
+    }
+  },
+  {
+    "id": 61,
+    "name": "Sizzling Black Pepper Beef",
+    "desc": "Beef slices cooked with black pepper sauce and mixed vegetables on a hot plate.",
+    "price": 35,
+    "image": "Assets/meals/sizzling-black-pepper-beef.jpg",
+    "category": "sizzling-plate",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": "CHEF-CHOICE",
+    "spiceOptions": ["non-spicy", "mild"],
+    "details": {
+      "meat": "Beef",
+      "allergens": "Soy",
+      "calories": "740 kcal"
+    }
+  },
+  {
+    "id": 62,
+    "name": "Sizzling Black Pepper Lamb",
+    "desc": "Lamb stir-fried in rich black pepper sauce with vegetables, served sizzling hot.",
+    "price": 35,
+    "image": "Assets/meals/sizzling-black-pepper-lamb.jpg",
+    "category": "sizzling-plate",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": null,
+    "spiceOptions": ["non-spicy", "mild"],
+    "details": {
+      "meat": "Lamb",
+      "allergens": "Soy",
+      "calories": "800 kcal"
+    }
+  },
+  {
+    "id": 63,
+    "name": "Sizzling Chili Beef",
+    "desc": "Spicy stir-fried beef with fresh chili and vegetables, served on a hot iron plate.",
+    "price": 35,
+    "image": "Assets/meals/sizzling-chili-beef.jpg",
+    "category": "sizzling-plate",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": "SPICY",
+    "spiceOptions": ["mild", "hot", "very-hot"],
+    "details": {
+      "meat": "Beef",
+      "allergens": "Soy",
+      "calories": "760 kcal"
+    }
+  },
+  {
+    "id": 64,
+    "name": "Sizzling Chili Lamb",
+    "desc": "Lamb slices cooked with chili and vegetables on a sizzling hot plate.",
+    "price": 35,
+    "image": "Assets/meals/sizzling-chili-lamb.jpg",
+    "category": "sizzling-plate",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": "SPICY",
+    "spiceOptions": ["mild", "hot", "very-hot"],
+    "details": {
+      "meat": "Lamb",
+      "allergens": "Soy",
+      "calories": "820 kcal"
+    }
+  },
+  {
+    "id": 65,
+    "name": "Sizzling Squid with Chili Sauce",
+    "desc": "Tender squid stir-fried with chili sauce and vegetables, served sizzling hot.",
+    "price": 35,
+    "image": "Assets/meals/sizzling-squid.jpg",
+    "category": "sizzling-plate",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": null,
+    "spiceOptions": ["mild", "hot"],
+    "details": {
+      "meat": "Seafood (Squid)",
+      "allergens": "Seafood, Soy",
+      "calories": "680 kcal"
+    }
+  },
+  {
+    "id": 66,
+    "name": "Sichuan Boiled Beef in Chili Oil",
+    "desc": "Thinly sliced beef cooked in rich Sichuan chili oil broth with vegetables and numbing spices.",
+    "price": 39,
+    "image": "Assets/meals/sichuan-boiled-beef.jpg",
+    "category": "beef",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": "SPICY",
+    "spiceOptions": ["mild", "hot", "very-hot"],
+    "details": {
+      "meat": "Beef",
+      "allergens": "Soy",
+      "calories": "850 kcal"
+    }
+  },
+  {
+    "id": 67,
+    "name": "Chili Beef Stir Fry",
+    "desc": "Stir-fried beef with fresh chili and mixed vegetables in savory sauce.",
+    "price": 32,
+    "image": "Assets/meals/chili-beef-stir-fry.jpg",
+    "category": "beef",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": null,
+    "spiceOptions": ["non-spicy", "mild", "hot"],
+    "details": {
+      "meat": "Beef",
+      "allergens": "Soy",
+      "calories": "720 kcal"
+    }
+  },
+  {
+    "id": 68,
+    "name": "Stone Pot Braised Beef Brisket",
+    "desc": "Slow-braised beef brisket cooked in stone pot with vegetables and rich house sauce.",
+    "price": 34,
+    "image": "Assets/meals/stone-pot-braised-beef-brisket.jpg",
+    "category": "beef",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": "CHEF-CHOICE",
+    "spiceOptions": ["non-spicy", "mild"],
+    "details": {
+      "meat": "Beef Brisket",
+      "allergens": "Soy",
+      "calories": "880 kcal"
+    }
+  },
+  {
+    "id": 69,
+    "name": "Dry Pot Spicy Beef",
+    "desc": "Spicy dry pot beef cooked with vegetables and chili in bold Sichuan style.",
+    "price": 32,
+    "image": "Assets/meals/dry-pot-spicy-beef.jpg",
+    "category": "beef",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": "SPICY",
+    "spiceOptions": ["mild", "hot", "very-hot"],
+    "details": {
+      "meat": "Beef",
+      "allergens": "Soy",
+      "calories": "820 kcal"
+    }
+  },
+  {
+    "id": 70,
+    "name": "Spicy Wok-Fried Wagyu",
+    "desc": "Premium wagyu beef stir-fried with aromatic spices and vegetables.",
+    "price": 45.9,
+    "image": "Assets/meals/wok-fried-wagyu.jpg",
+    "category": "beef",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": "PREMIUM",
+    "spiceOptions": ["mild", "hot"],
+    "details": {
+      "meat": "Wagyu Beef",
+      "allergens": "Soy",
+      "calories": "950 kcal"
+    }
+  },
+  {
+    "id": 71,
+    "name": "Black Pepper Wagyu Cubes",
+    "desc": "Tender wagyu beef cubes cooked in black pepper sauce with vegetables.",
+    "price": 45.9,
+    "image": "Assets/meals/black-pepper-wagyu-cubes.jpg",
+    "category": "beef",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": "PREMIUM",
+    "spiceOptions": ["non-spicy", "mild"],
+    "details": {
+      "meat": "Wagyu Beef",
+      "allergens": "Soy",
+      "calories": "940 kcal"
+    }
+  },
+  {
+    "id": 72,
+    "name": "Twice-Cooked Beef",
+    "desc": "Traditional Sichuan-style twice-cooked beef with vegetables and chili bean sauce.",
+    "price": 32,
+    "image": "Assets/meals/twice-cooked-beef.jpg",
+    "category": "beef",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": null,
+    "spiceOptions": ["mild", "hot"],
+    "details": {
+      "meat": "Beef",
+      "allergens": "Soy",
+      "calories": "780 kcal"
+    }
+  },
+  {
+    "id": 73,
+    "name": "Spicy Lamb Ribs",
+    "desc": "Tender lamb ribs stir-fried with aromatic spices and fresh chili.",
+    "price": 39,
+    "image": "Assets/meals/spicy-lamb-ribs.jpg",
+    "category": "lamb",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": "POPULAR",
+    "spiceOptions": ["non-spicy", "mild", "hot", "very-hot"],
+    "details": {
+      "meat": "Lamb",
+      "allergens": "Soy",
+      "calories": "750-900 kcal"
+    }
+  },
+  {
+    "id": 74,
+    "name": "Garlic Chili Lamb Ribs",
+    "desc": "Lamb ribs tossed with garlic, chili flakes and house sauce.",
+    "price": 39,
+    "image": "Assets/meals/garlic-chili-lamb-ribs.jpg",
+    "category": "lamb",
+    "branches": ["southbank"],
+    "type": "hot",
+    "spiceOptions": ["non-spicy", "mild", "hot", "very-hot"],
+    "details": {
+      "meat": "Lamb",
+      "allergens": "Soy",
+      "calories": "800 kcal"
+    }
+  },
+  {
+    "id": 75,
+    "name": "Cumin Lamb Ribs",
+    "desc": "Classic Xinjiang-style lamb ribs seasoned heavily with cumin and chili.",
+    "price": 39,
+    "image": "Assets/meals/cumin-lamb-ribs.jpg",
+    "category": "lamb",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": "CHEF",
+    "spiceOptions": ["non-spicy", "mild", "hot", "very-hot"],
+    "details": {
+      "meat": "Lamb",
+      "allergens": "Soy",
+      "calories": "850 kcal"
+    }
+  },
+  {
+    "id": 76,
+    "name": "Chili Lamb Stir Fry",
+    "desc": "Sliced lamb stir-fried with mixed vegetables and spicy sauce.",
+    "price": 32,
+    "image": "Assets/meals/chili-lamb-stir-fry.jpg",
+    "category": "lamb",
+    "branches": ["southbank"],
+    "type": "hot",
+    "spiceOptions": ["non-spicy", "mild", "hot", "very-hot"],
+    "details": {
+      "meat": "Lamb",
+      "allergens": "Soy",
+      "calories": "700 kcal"
+    }
+  },
+  {
+    "id": 77,
+    "name": "Kung Pao Chicken",
+    "desc": "Diced chicken stir-fried with peanuts, chili and sweet-spicy sauce.",
+    "price": 32,
+    "image": "Assets/meals/kung-pao-chicken.jpg",
+    "category": "chicken",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": "BESTSELLER",
+    "spiceOptions": ["non-spicy", "mild", "hot", "very-hot"],
+    "details": {
+      "meat": "Chicken",
+      "allergens": "Peanuts, Soy",
+      "calories": "750 kcal"
+    }
+  },
+  {
+    "id": 78,
+    "name": "Mixed Chili with Diced Chicken",
+    "desc": "Chicken cubes cooked with mixed chili and house sauce.",
+    "price": 32,
+    "image": "Assets/meals/mixed-chili-with-diced-chicken.jpg",
+    "category": "chicken",
+    "branches": ["southbank"],
+    "type": "hot",
+    "spiceOptions": ["non-spicy", "mild", "hot", "very-hot"],
+    "details": {
+      "meat": "Chicken",
+      "allergens": "Soy",
+      "calories": "720 kcal"
+    }
+  },
+  {
+    "id": 79,
+    "name": "Stone Pot Dry Spicy Chicken",
+    "desc": "Signature dry-spicy chicken cooked in a traditional stone pot.",
+    "price": 32,
+    "image": "Assets/meals/stone-pot-dry-spicy-chicken.jpg",
+    "category": "chicken",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": "SIGNATURE",
+    "spiceOptions": ["non-spicy", "mild", "hot", "very-hot"],
+    "details": {
+      "meat": "Chicken",
+      "allergens": "Soy",
+      "calories": "800 kcal"
+    }
+  },
+  {
+    "id": 80,
+    "name": "Spicy Chicken Gizzards",
+    "desc": "Tender chicken gizzards stir-fried with chili and vegetables.",
+    "price": 28,
+    "image": "Assets/meals/spicy-chicken-gizzards.jpg",
+    "category": "chicken",
+    "branches": ["southbank"],
+    "type": "hot",
+    "spiceOptions": ["non-spicy", "mild", "hot", "very-hot"],
+    "details": {
+      "meat": "Chicken",
+      "allergens": "Soy",
+      "calories": "650 kcal"
+    }
+  },
+  {
+    "id": 81,
+    "name": "Grilled Spicy Fish",
+    "desc": "Whole grilled fish topped with spicy Xinjiang-style sauce and herbs.",
+    "price": 65,
+    "image": "Assets/meals/grilled-spicy-fish.jpg",
+    "category": "grilled-fish",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": "CHEF",
+    "spiceOptions": ["non-spicy", "mild", "hot", "very-hot"],
+    "details": {
+      "meat": "Fish",
+      "allergens": "Fish, Soy",
+      "calories": "900-1100 kcal"
+    }
+  },
+  {
+    "id": 82,
+    "name": "Grilled Fish with Garlic",
+    "desc": "Whole grilled fish infused with garlic and house seasoning.",
+    "price": 65,
+    "image": "Assets/meals/grilled-fish-with-garlic.jpg",
+    "category": "grilled-fish",
+    "branches": ["southbank"],
+    "type": "hot",
+    "spiceOptions": ["non-spicy", "mild", "hot", "very-hot"],
+    "details": {
+      "meat": "Fish",
+      "allergens": "Fish, Soy",
+      "calories": "950 kcal"
+    }
+  },
+  {
+    "id": 83,
+    "name": "Mapo Tofu",
+    "desc": "Soft tofu cooked in rich Sichuan chili bean sauce with aromatic spices.",
+    "price": 18,
+    "image": "Assets/meals/mapo-tofu.jpg",
+    "category": "vegetable-tofu",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": "BESTSELLER",
+    "spiceOptions": ["non-spicy", "mild", "hot", "very-hot"],
+    "details": {
+      "meat": "None",
+      "allergens": "Soy",
+      "calories": "450-550 kcal"
+    }
+  },
+  {
+    "id": 84,
+    "name": "Spicy Garlic Eggplant",
+    "desc": "Tender eggplant stir-fried with garlic and spicy house sauce.",
+    "price": 19,
+    "image": "Assets/meals/spicy-garlic-eggplant.jpg",
+    "category": "vegetable-tofu",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": null,
+    "spiceOptions": ["non-spicy", "mild", "hot"],
+    "details": {
+      "meat": "None",
+      "allergens": "Soy",
+      "calories": "400-500 kcal"
+    }
+  },
+  {
+    "id": 85,
+    "name": "Spicy and Sour Shredded Potato",
+    "desc": "Thinly shredded potato tossed in a tangy and mildly spicy sauce.",
+    "price": 19,
+    "image": "Assets/meals/shredded-potato.jpg",
+    "category": "vegetable-tofu",
+    "branches": ["southbank","sunnybank"],
+    "type": "hot",
+    "badgeType": null,
+    "spiceOptions": ["non-spicy", "mild", "hot"],
+    "details": {
+      "meat": "None",
+      "allergens": "None",
+      "calories": "350-450 kcal"
+    }
+  },
+  {
+    "id": 86,
+    "name": "Stir-Fried Potato, Eggplant & Capsicum",
+    "desc": "Classic trio of vegetables stir-fried with savory sauce.",
+    "price": 19,
+    "image": "Assets/meals/potato-eggplant-capsicum.jpg",
+    "category": "vegetable-tofu",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": "CHEF SPECIAL",
+    "spiceOptions": ["non-spicy", "mild", "hot"],
+    "details": {
+      "meat": "None",
+      "allergens": "Soy",
+      "calories": "420-520 kcal"
+    }
+  },
+  {
+    "id": 87,
+    "name": "Stir-Fried Cabbage with Garlic & Chili",
+    "desc": "Fresh cabbage wok-fried with garlic and light chili flavor.",
+    "price": 19,
+    "image": "Assets/meals/stir-fried-cabbage.jpg",
+    "category": "vegetable-tofu",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": null,
+    "spiceOptions": ["non-spicy", "mild"],
+    "details": {
+      "meat": "None",
+      "allergens": "None",
+      "calories": "300-400 kcal"
+    }
+  },
+  {
+    "id": 88,
+    "name": "Stir-Fried Eggplant & Green Beans",
+    "desc": "Eggplant and green beans stir-fried in savory garlic sauce.",
+    "price": 20,
+    "image": "Assets/meals/eggplant-green-beans.jpg",
+    "category": "vegetable-tofu",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": "NEW",
+    "spiceOptions": ["non-spicy", "mild", "hot"],
+    "details": {
+      "meat": "None",
+      "allergens": "Soy",
+      "calories": "400-500 kcal"
+    }
+  },
+  {
+    "id": 89,
+    "name": "Griddle Squid",
+    "desc": "Sizzling squid cooked on hot griddle with chili, garlic and mixed vegetables.",
+    "price": 35,
+    "image": "Assets/meals/griddle-squid.jpg",
+    "category": "griddle",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": "SOLD OUT",
+    "spiceOptions": ["non-spicy", "mild", "hot", "very-hot"],
+    "details": {
+      "meat": "Seafood (Squid)",
+      "allergens": "Seafood",
+      "calories": "500-650 kcal"
+    }
+  },
+  {
+    "id": 90,
+    "name": "Griddle Spicy Chicken",
+    "desc": "Tender chicken pieces stir-fried on a sizzling griddle with chili and capsicum.",
+    "price": 35,
+    "image": "Assets/meals/griddle-spicy-chicken.jpg",
+    "category": "griddle",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": "BESTSELLER",
+    "spiceOptions": ["non-spicy", "mild", "hot", "very-hot"],
+    "details": {
+      "meat": "Chicken",
+      "allergens": "Soy",
+      "calories": "600-750 kcal"
+    }
+  },
+  {
+    "id": 91,
+    "name": "Griddle Spicy Prawns",
+    "desc": "Fresh prawns cooked on hot griddle with house chili sauce and vegetables.",
+    "price": 45,
+    "image": "Assets/meals/griddle-spicy-prawns.jpg",
+    "category": "griddle",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": "CHEF SPECIAL",
+    "spiceOptions": ["non-spicy", "mild", "hot", "very-hot"],
+    "details": {
+      "meat": "Seafood (Prawns)",
+      "allergens": "Seafood",
+      "calories": "550-700 kcal"
+    }
+  },
+  {
+    "id": 92,
+    "name": "Griddle Spicy Potatoes",
+    "desc": "Sliced potatoes cooked on sizzling plate with chili, garlic and capsicum.",
+    "price": 22,
+    "image": "Assets/meals/griddle-spicy-potatoes.jpg",
+    "category": "griddle",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": null,
+    "spiceOptions": ["non-spicy", "mild", "hot"],
+    "details": {
+      "meat": "None",
+      "allergens": "None",
+      "calories": "450-550 kcal"
+    }
+  },
+  {
+    "id": 93,
+    "name": "Stir-Fried Prawn with Celery",
+    "desc": "Fresh prawns stir-fried with celery and seasonal vegetables in light soy sauce.",
+    "price": 43,
+    "image": "Assets/meals/stirfried-prawn-celery.jpg",
+    "category": "sea-food",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": "CHEF SPECIAL",
+    "isAvailable": true,
+    "spiceOptions": ["non-spicy", "mild"],
+    "details": {
+      "meat": "Seafood (Prawns)",
+      "allergens": "Seafood, Soy",
+      "calories": "550-700 kcal"
+    }
+  },
+  {
+    "id": 94,
+    "name": "Crispy Barramundi with Sweet & Sour Sauce",
+    "desc": "Deep-fried barramundi topped with house sweet and sour sauce.",
+    "price": 48,
+    "image": "Assets/meals/crispy-barramundi.jpg",
+    "category": "sea-food",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": "BESTSELLER",
+    "isAvailable": true,
+    "spiceOptions": ["non-spicy", "mild"],
+    "details": {
+      "meat": "Seafood (Barramundi)",
+      "allergens": "Fish",
+      "calories": "700-850 kcal"
+    }
+  },
+  {
+    "id": 95,
+    "name": "Sichuan Boiled Fish in Chili Oil",
+    "desc": "Traditional Sichuan-style fish fillets cooked in rich chili oil broth.",
+    "price": 39,
+    "image": "Assets/meals/sichuan-boiled-fish.jpg",
+    "category": "sea-food",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": null,
+    "isAvailable": false,
+    "spiceOptions": ["mild", "hot", "very-hot"],
+    "details": {
+      "meat": "Seafood (Fish)",
+      "allergens": "Fish",
+      "calories": "650-800 kcal"
+    }
+  },
+  {
+    "id": 96,
+    "name": "Soy-Braised Barramundi",
+    "desc": "Barramundi braised in rich soy-based sauce with herbs and spices.",
+    "price": 46,
+    "image": "Assets/meals/soy-braised-barramundi.jpg",
+    "category": "sea-food",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": null,
+    "isAvailable": true,
+    "spiceOptions": ["non-spicy", "mild"],
+    "details": {
+      "meat": "Seafood (Barramundi)",
+      "allergens": "Fish, Soy",
+      "calories": "600-750 kcal"
+    }
+  },
+  {
+    "id": 97,
+    "name": "Dry-Braised Spicy Barramundi",
+    "desc": "Dry-style braised barramundi cooked with chili and aromatic spices.",
+    "price": 46,
+    "image": "Assets/meals/dry-braised-barramundi.jpg",
+    "category": "sea-food",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": null,
+    "isAvailable": true,
+    "spiceOptions": ["mild", "hot"],
+    "details": {
+      "meat": "Seafood (Barramundi)",
+      "allergens": "Fish",
+      "calories": "650-800 kcal"
+    }
+  },
+  {
+    "id": 98,
+    "name": "Steamed Barramundi",
+    "desc": "Whole barramundi steamed with ginger, scallions and light soy sauce.",
+    "price": 46,
+    "image": "Assets/meals/steamed-barramundi.jpg",
+    "category": "sea-food",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": "HEALTHY",
+    "isAvailable": true,
+    "spiceOptions": ["non-spicy"],
+    "details": {
+      "meat": "Seafood (Barramundi)",
+      "allergens": "Fish, Soy",
+      "calories": "500-650 kcal"
+    }
+  },
+  {
+    "id": 99,
+    "name": "Prawn with Braised Omelette",
+    "desc": "Juicy prawns served over soft braised omelette in savory sauce.",
+    "price": 32,
+    "image": "Assets/meals/prawn-braised-omelette.jpg",
+    "category": "sea-food",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": null,
+    "isAvailable": true,
+    "spiceOptions": ["non-spicy", "mild"],
+    "details": {
+      "meat": "Seafood (Prawns)",
+      "allergens": "Seafood, Egg",
+      "calories": "600-750 kcal"
+    }
+  },
+  {
+    "id": 100,
+    "name": "Kung Pao Prawns",
+    "desc": "Classic Kung Pao style prawns with peanuts, chili and vegetables.",
+    "price": 46,
+    "image": "Assets/meals/kung-pao-prawns.jpg",
+    "category": "sea-food",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": "POPULAR",
+    "isAvailable": true,
+    "spiceOptions": ["mild", "hot"],
+    "details": {
+      "meat": "Seafood (Prawns)",
+      "allergens": "Seafood, Peanuts",
+      "calories": "650-800 kcal"
+    }
+  },
+  {
+    "id": 101,
+    "name": "Beef Bun",
+    "desc": "Steamed fluffy buns filled with seasoned minced beef.",
+    "price": 26,
+    "image": "Assets/meals/lamb-bun.jpg",
+    "category": "buns-dumplings",
+    "branches": ["southbank"],
+    "type": "steamed",
+    "badgeType": "POPULAR",
+    "isAvailable": true,
+    "spiceOptions": ["non-spicy", "mild"],
+    "details": {
+      "meat": "Beef",
+      "allergens": "Gluten",
+      "calories": "600-750 kcal"
+    }
+  },
+  {
+    "id": 102,
+    "name": "Steamed Lamb Bun",
+    "desc": "Traditional steamed buns stuffed with juicy lamb filling.",
+    "price": 26,
+    "image": "Assets/meals/lamb-bun.jpg",
+    "category": "buns-dumplings",
+    "branches": ["southbank"],
+    "type": "steamed",
+    "badgeType": null,
+    "isAvailable": true,
+    "spiceOptions": ["non-spicy", "mild"],
+    "details": {
+      "meat": "Lamb",
+      "allergens": "Gluten",
+      "calories": "650-800 kcal"
+    }
+  },
+  {
+    "id": 103,
+    "name": "Lamb Dumplings (12 Pieces)",
+    "desc": "Handmade boiled dumplings filled with seasoned lamb.",
+    "price": 20,
+    "image": "Assets/meals/lamb-dumplings.jpg",
+    "category": "buns-dumplings",
+    "branches": ["southbank","sunnybank"],
+    "type": "boiled",
+    "badgeType": "BESTSELLER",
+    "isAvailable": true,
+    "spiceOptions": ["non-spicy", "mild", "hot"],
+    "details": {
+      "meat": "Lamb",
+      "allergens": "Gluten",
+      "calories": "700-850 kcal"
+    }
+  },
+  {
+    "id": 104,
+    "name": "Beef Dumplings (12 Pieces)",
+    "desc": "Classic boiled dumplings filled with seasoned beef.",
+    "price": 20,
+    "image": "Assets/meals/beef-dumplings.jpg",
+    "category": "buns-dumplings",
+    "branches": ["southbank","sunnybank"],
+    "type": "boiled",
+    "badgeType": null,
+    "isAvailable": true,
+    "spiceOptions": ["non-spicy", "mild", "hot"],
+    "details": {
+      "meat": "Beef",
+      "allergens": "Gluten",
+      "calories": "700-850 kcal"
+    }
+  },
+  {
+    "id": 105,
+    "name": "Pan Fried Lamb Dumplings (10 Pieces)",
+    "desc": "Crispy bottom pan-fried dumplings with savory lamb filling.",
+    "price": 18,
+    "image": "Assets/meals/pan-fried-lamb-dumplings.jpg",
+    "category": "buns-dumplings",
+    "branches": ["southbank"],
+    "type": "fried",
+    "badgeType": null,
+    "isAvailable": true,
+    "spiceOptions": ["non-spicy", "mild", "hot"],
+    "details": {
+      "meat": "Lamb",
+      "allergens": "Gluten",
+      "calories": "750-900 kcal"
+    }
+  },
+  {
+    "id": 106,
+    "name": "Pan Fried Beef Dumplings (10 Pieces)",
+    "desc": "Golden pan-fried dumplings filled with seasoned beef.",
+    "price": 18,
+    "image": "Assets/meals/pan-fried-beef-dumplings.jpg",
+    "category": "buns-dumplings",
+    "branches": ["southbank"],
+    "type": "fried",
+    "badgeType": null,
+    "isAvailable": true,
+    "spiceOptions": ["non-spicy", "mild", "hot"],
+    "details": {
+      "meat": "Beef",
+      "allergens": "Gluten",
+      "calories": "750-900 kcal"
+    }
+  },
+  {
+    "id": 107,
+    "name": "Chicken Dumplings (12 Pieces)",
+    "desc": "Boiled dumplings stuffed with tender chicken filling.",
+    "price": 20,
+    "image": "Assets/meals/chicken-dumplings.jpg",
+    "category": "buns-dumplings",
+    "branches": ["southbank","sunnybank"],
+    "type": "boiled",
+    "badgeType": "FAMILY FAVORITE",
+    "isAvailable": true,
+    "spiceOptions": ["non-spicy", "mild"],
+    "details": {
+      "meat": "Chicken",
+      "allergens": "Gluten",
+      "calories": "650-800 kcal"
+    }
+  },
+  {
+    "id": 108,
+    "name": "Pan Fried Veg Dumplings (10 Pieces)",
+    "desc": "Crispy pan-fried dumplings filled with mixed vegetables.",
+    "price": 18,
+    "image": "Assets/meals/pan-fried-veg-dumplings.jpg",
+    "category": "buns-dumplings",
+    "branches": ["southbank"],
+    "type": "fried",
+    "badgeType": null,
+    "isAvailable": false,
+    "spiceOptions": ["non-spicy", "mild"],
+    "details": {
+      "meat": "Vegetarian",
+      "allergens": "Gluten",
+      "calories": "550-700 kcal"
+    }
+  },
+  {
+    "id": 109,
+    "name": "Chopped Meat Pilov",
+    "desc": "Traditional Uzbek pilov with chopped beef, carrot and fragrant rice.",
+    "price": 28,
+    "image": "Assets/meals/chopped-meat-pilov.jpg",
+    "category": "polo-rice",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": "CHEF_SPECIAL",
+    "spiceOptions": ["non-spicy"],
+    "details": {
+      "meat": "Beef",
+      "allergens": "None",
+      "calories": "780 kcal"
+    }
+  },
+  {
+    "id": 110,
+    "name": "Uzbek Polo Rice Combo",
+    "desc": "Large combo platter of Uzbek pilov with assorted sides.",
+    "price": 88,
+    "image": "Assets/meals/uzbek-polo-rice-combo.jpg",
+    "category": "polo-rice",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": "SOLD_OUT",
+    "spiceOptions": ["non-spicy"],
+    "details": {
+      "meat": "Mixed",
+      "allergens": "None",
+      "calories": "1600 kcal"
+    }
+  },
+  {
+    "id": 111,
+    "name": "Pilov with Piter Manta Set",
+    "desc": "Pilov served with steamed manta dumplings.",
+    "price": 28,
+    "image": "Assets/meals/pilov-piter-manta.jpg",
+    "category": "polo-rice",
+    "branches": ["southbank"],
+    "type": "hot",
+    "spiceOptions": ["non-spicy"],
+    "details": {
+      "meat": "Lamb",
+      "allergens": "Gluten",
+      "calories": "900 kcal"
+    }
+  },
+  {
+    "id": 112,
+    "name": "Lamb Shank Pilov",
+    "desc": "Slow-cooked lamb shank served over traditional pilov rice.",
+    "price": 30,
+    "image": "Assets/meals/lamb-shank-pilov.jpg",
+    "category": "polo-rice",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": "POPULAR",
+    "spiceOptions": ["non-spicy"],
+    "details": {
+      "meat": "Lamb",
+      "allergens": "None",
+      "calories": "950 kcal"
+    }
+  },
+  {
+    "id": 113,
+    "name": "Lamb Curry Polo Rice",
+    "desc": "Pilov rice served with rich lamb curry.",
+    "price": 30,
+    "image": "Assets/meals/lamb-curry-polo-rice.jpg",
+    "category": "polo-rice",
+    "branches": ["southbank"],
+    "type": "hot",
+    "spiceOptions": ["mild", "hot"],
+    "details": {
+      "meat": "Lamb",
+      "allergens": "Dairy",
+      "calories": "880 kcal"
+    }
+  },
+
+  {
+    "id": 114,
+    "name": "Vegetarian Pide",
+    "desc": "Turkish flatbread topped with seasonal vegetables and cheese.",
+    "price": 21,
+    "image": "Assets/meals/vegetarian-pide.jpg",
+    "category": "pide",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": "VEGETARIAN",
+    "spiceOptions": ["non-spicy"],
+    "details": {
+      "meat": "None",
+      "allergens": "Gluten, Dairy",
+      "calories": "600 kcal"
+    }
+  },
+  {
+    "id": 115,
+    "name": "Chicken Mushroom Pide",
+    "desc": "Turkish pide with chicken and mushroom topping.",
+    "price": 22,
+    "image": "Assets/meals/chicken-mushroom-pide.jpg",
+    "category": "pide",
+    "branches": ["southbank"],
+    "type": "hot",
+    "spiceOptions": ["non-spicy", "mild"],
+    "details": {
+      "meat": "Chicken",
+      "allergens": "Gluten, Dairy",
+      "calories": "720 kcal"
+    }
+  },
+  {
+    "id": 116,
+    "name": "Spinach & Feta Pide",
+    "desc": "Classic Turkish pide with spinach and feta cheese.",
+    "price": 21,
+    "image": "Assets/meals/spinach-feta-pide.jpg",
+    "category": "pide",
+    "branches": ["southbank"],
+    "type": "hot",
+    "badgeType": "BESTSELLER",
+    "spiceOptions": ["non-spicy"],
+    "details": {
+      "meat": "None",
+      "allergens": "Gluten, Dairy",
+      "calories": "650 kcal"
+    }
+  },
+  {
+    "id": 117,
+    "name": "Salami (Sucuk) Pide",
+    "desc": "Turkish pide topped with sucuk salami and cheese.",
+    "price": 22,
+    "image": "Assets/meals/salami-pide.jpg",
+    "category": "pide",
+    "branches": ["southbank"],
+    "type": "hot",
+    "spiceOptions": ["non-spicy"],
+    "details": {
+      "meat": "Beef Salami",
+      "allergens": "Gluten, Dairy",
+      "calories": "750 kcal"
+    }
+  },
+
+  {
+    "id": 118,
+    "name": "Lamb Salad",
+    "desc": "Fresh garden salad topped with grilled lamb slices.",
+    "price": 22,
+    "image": "Assets/meals/lamb-salad.jpg",
+    "category": "salads",
+    "branches": ["southbank"],
+    "type": "cold",
+    "spiceOptions": ["non-spicy"],
+    "details": {
+      "meat": "Lamb",
+      "allergens": "None",
+      "calories": "520 kcal"
+    }
+  },
+  {
+    "id": 119,
+    "name": "Chicken Salad",
+    "desc": "Fresh salad with grilled chicken strips.",
+    "price": 16,
+    "image": "Assets/meals/chicken-salad.jpg",
+    "category": "salads",
+    "branches": ["southbank"],
+    "type": "cold",
+    "badgeType": "HEALTHY",
+    "spiceOptions": ["non-spicy"],
+    "details": {
+      "meat": "Chicken",
+      "allergens": "None",
+      "calories": "480 kcal"
+    }
+  },
+  {
+    "id": 120,
+    "name": "Garden Salad",
+    "desc": "Mixed seasonal vegetables with house dressing.",
+    "price": 13,
+    "image": "Assets/meals/garden-salad.jpg",
+    "category": "salads",
+    "branches": ["southbank"],
+    "type": "cold",
+    "badgeType": "VEGETARIAN",
+    "spiceOptions": ["non-spicy"],
+    "details": {
+      "meat": "None",
+      "allergens": "None",
+      "calories": "320 kcal"
+    }
+  },
+
+  {
+    "id": 121,
+    "name": "Turkish Rice",
+    "desc": "Light and fluffy Turkish-style seasoned rice.",
+    "price": 6.5,
+    "image": "Assets/meals/turkish-rice.jpg",
+    "category": "rice",
+    "branches": ["southbank"],
+    "type": "hot",
+    "spiceOptions": ["non-spicy"],
+    "details": {
+      "meat": "None",
+      "allergens": "None",
+      "calories": "250 kcal"
+    }
+  },
+  {
+    "id": 122,
+    "name": "Spicy Beef Fried Rice",
+    "desc": "Fried rice with beef and chili spices.",
+    "price": 21,
+    "image": "Assets/meals/spicy-beef-fried-rice.jpg",
+    "category": "rice",
+    "branches": ["southbank"],
+    "type": "hot",
+    "spiceOptions": ["mild", "hot"],
+    "details": {
+      "meat": "Beef",
+      "allergens": "Soy",
+      "calories": "750 kcal"
+    }
+  },
+  {
+    "id": 123,
+    "name": "Prawn Fried Rice",
+    "desc": "Classic fried rice with prawns and vegetables.",
+    "price": 22,
+    "image": "Assets/meals/prawn-fried-rice.jpg",
+    "category": "rice",
+    "branches": ["southbank"],
+    "type": "hot",
+    "spiceOptions": ["non-spicy", "mild"],
+    "details": {
+      "meat": "Prawn",
+      "allergens": "Shellfish, Soy",
+      "calories": "720 kcal"
+    }
+  },
+  {
+    "id": 124,
+    "name": "Chicken Fried Rice",
+    "desc": "Fried rice with tender chicken pieces.",
+    "price": 21,
+    "image": "Assets/meals/chicken-fried-rice.jpg",
+    "category": "rice",
+    "branches": ["southbank"],
+    "type": "hot",
+    "spiceOptions": ["non-spicy", "mild"],
+    "details": {
+      "meat": "Chicken",
+      "allergens": "Soy",
+      "calories": "700 kcal"
+    }
+  },
+  {
+    "id": 125,
+    "name": "Steamed Rice",
+    "desc": "Simple steamed white rice.",
+    "price": 2.5,
+    "image": "Assets/meals/steamed-rice.jpg",
+    "category": "rice",
+    "branches": ["southbank","sunnybank"],
+    "type": "hot",
+    "spiceOptions": ["non-spicy"],
+    "details": {
+      "meat": "None",
+      "allergens": "None",
+      "calories": "200 kcal"
+    }
+  },
+
+  {
+    "id": 126,
+    "name": "Baklava",
+    "desc": "Traditional layered pastry with nuts and syrup.",
+    "price": 12,
+    "image": "Assets/meals/baklava.jpg",
+    "category": "desserts",
+    "branches": ["southbank"],
+    "type": "cold",
+    "badgeType": "SOLD_OUT",
+    "details": {
+      "meat": "None",
+      "allergens": "Nuts, Gluten",
+      "calories": "450 kcal"
+    }
+  },
+  {
+    "id": 127,
+    "name": "Burma Baklava",
+    "desc": "Rolled baklava filled with pistachio.",
+    "price": 12,
+    "image": "Assets/meals/burma-baklava.jpg",
+    "category": "desserts",
+    "branches": ["southbank"],
+    "type": "cold",
+    "details": {
+      "meat": "None",
+      "allergens": "Nuts, Gluten",
+      "calories": "430 kcal"
+    }
+  },
+  {
+    "id": 128,
+    "name": "Rice Pudding",
+    "desc": "Creamy traditional rice pudding.",
+    "price": 12,
+    "image": "Assets/meals/rice-pudding.jpg",
+    "category": "desserts",
+    "branches": ["southbank"],
+    "type": "cold",
+    "badgeType": "SOLD_OUT",
+    "details": {
+      "meat": "None",
+      "allergens": "Dairy",
+      "calories": "350 kcal"
+    }
+  },
+  {
+    "id": 129,
+    "name": "Tiramisu",
+    "desc": "Italian coffee-flavored layered dessert.",
+    "price": 12,
+    "image": "Assets/meals/tiramisu.jpg",
+    "category": "desserts",
+    "branches": ["southbank"],
+    "type": "cold",
+    "badgeType": "SOLD_OUT",
+    "details": {
+      "meat": "None",
+      "allergens": "Dairy, Gluten",
+      "calories": "420 kcal"
+    }
+  },
+  {
+    "id": 130,
+    "name": "Trifle",
+    "desc": "Layered sponge cake dessert with cream and fruit.",
+    "price": 12,
+    "image": "Assets/meals/trifle.jpg",
+    "category": "desserts",
+    "branches": ["southbank"],
+    "type": "cold",
+    "badgeType": "SOLD_OUT",
+    "details": {
+      "meat": "None",
+      "allergens": "Dairy, Gluten",
+      "calories": "400 kcal"
+    }
+  },
+  {
+    "id": 131,
+    "name": "Cheesecake",
+    "desc": "Classic creamy cheesecake with berry topping.",
+    "price": 12,
+    "image": "Assets/meals/cheesecake.jpg",
+    "category": "desserts",
+    "branches": ["southbank"],
+    "type": "cold",
+    "badgeType": "SOLD_OUT",
+    "details": {
+      "meat": "None",
+      "allergens": "Dairy, Gluten",
+      "calories": "450 kcal"
+    }
+  },
+  {
+    "id": 132,
+    "name": "Honeycake",
+    "desc": "Layered honey cake with cream frosting.",
+    "price": 12,
+    "image": "Assets/meals/honeycake.jpg",
+    "category": "desserts",
+    "branches": ["southbank"],
+    "type": "cold",
+    "badgeType": "SOLD_OUT",
+    "details": {
+      "meat": "None",
+      "allergens": "Dairy, Gluten",
+      "calories": "430 kcal"
+    }
+  },
+  {
+    "id": 133,
+    "name": "Biscoff Cheesecake",
+    "desc": "Creamy cheesecake with Biscoff topping.",
+    "price": 13.5,
+    "image": "Assets/meals/biscoff-cheesecake.jpg",
+    "category": "desserts",
+    "branches": ["southbank"],
+    "type": "cold",
+    "badgeType": "SOLD_OUT",
+    "details": {
+      "meat": "None",
+      "allergens": "Dairy, Gluten",
+      "calories": "480 kcal"
+    }
+  },
+
+  {
+    "id": 134,
+    "name": "Ayran",
+    "desc": "Traditional salted yogurt drink.",
+    "price": 18.9,
+    "image": "Assets/meals/ayran.jpg",
+    "category": "drinks",
+    "branches": ["southbank"],
+    "type": "cold",
+    "badgeType": "SOLD_OUT",
+    "details": {
+      "meat": "None",
+      "allergens": "Dairy",
+      "calories": "120 kcal"
+    }
+  },
+  {
+    "id": 135,
+    "name": "Yogurt Drink",
+    "desc": "Sweet yogurt-based drink.",
+    "price": 12,
+    "image": "Assets/meals/yogurt-drink.jpg",
+    "category": "drinks",
+    "branches": ["southbank","sunnybank"],
+    "type": "cold",
+    "details": {
+      "meat": "None",
+      "allergens": "Dairy",
+      "calories": "150 kcal"
+    }
+  },
+  {
+    "id": 136,
+    "name": "Coke",
+    "desc": null,
+    "price": 5,
+    "image": "Assets/meals/coke.jpg",
+    "category": "drinks",
+    "branches": ["southbank","sunnybank"],
+    "type": "cold",
+    "details": {
+      "meat": "None",
+      "allergens": "None",
+      "calories": "210 kcal"
+    }
+  },
+  {
+    "id": 137,
+    "name": "Sprite",
+    "desc": null,
+    "price": 5,
+    "image": "Assets/meals/sprite.jpg",
+    "category": "drinks",
+    "branches": ["southbank","sunnybank"],
+    "type": "cold",
+    "details": {
+      "meat": "None",
+      "allergens": "None",
+      "calories": "200 kcal"
+    }
+  },
+  {
+    "id": 138,
+    "name": "Fanta Orange",
+    "desc": null,
+    "price": 5,
+    "image": "Assets/meals/fanta-orange.jpg",
+    "category": "drinks",
+    "branches": ["southbank","sunnybank"],
+    "type": "cold",
+    "details": {
+      "meat": "None",
+      "allergens": "None",
+      "calories": "220 kcal"
+    }
+  },
+  {
+    "id": 139,
+    "name": "Coke No Sugar",
+    "desc": null,
+    "price": 5,
+    "image": "Assets/meals/coke-no-sugar.jpg",
+    "category": "drinks",
+    "branches": ["southbank","sunnybank"],
+    "type": "cold",
+    "details": {
+      "meat": "None",
+      "allergens": "None",
+      "calories": "0 kcal"
+    }
+  },
+  {
+    "id": 140,
+    "name": "Pump Spring Water",
+    "desc": "Bottled spring water.",
+    "price": 5,
+    "image": "Assets/meals/pump-spring-water.jpg",
+    "category": "drinks",
+    "branches": ["southbank","sunnybank"],
+    "type": "cold",
+    "badgeType": "SOLD_OUT",
+    "details": {
+      "meat": "None",
+      "allergens": "None",
+      "calories": "0 kcal"
+    }
+  },
+  {
+    "id": 141,
+    "name": "Pump Water Berry",
+    "desc": "Berry flavored water.",
+    "price": 5,
+    "image": "Assets/meals/pump-water-berry.jpg",
+    "category": "drinks",
+    "branches": ["southbank","sunnybank"],
+    "type": "cold",
+    "details": {
+      "meat": "None",
+      "allergens": "None",
+      "calories": "10 kcal"
+    }
+  }
+]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

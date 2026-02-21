@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sayram Menu</title>
+
+  <link rel="stylesheet" href="../shared.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fuzzy+Bubbles:wght@400;700&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- HEADER (same as homepage) -->
+  <header class="site-header">
+    <nav class="navbar">
+      <div class="left">
+        <a href="../index.html">
+          <img class="logo" src="../logoNoBg.png" alt="Sayram Logo">
+        </a>
+      </div>
+
+      <div class="burger" id="burger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <div class="right" id="nav-links">
+        <a class="nav-link nav-link--primary" href="../index.html">Home</a>
+        <a class="nav-link nav-link" href="../index.html#delivery">Order</a>
+        <a class="nav-link" href="../index.html#gallery">Gallery</a>
+        <a class="nav-link" href="../index.html#specials">Specials</a>
+        <a class="nav-link" href="../index.html#visit">Contact Us</a>
+        <a class="nav-link" href="../index.html#story">About Us</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="page">
+
+    <div class="topbar">
+      <div class="title">
+        <h1>Our Full Menu</h1>
+        <p>Explore every handcrafted dish. Filter by category and spice level, and tap any meal for details.</p>
+      </div>
+
+      <div class="branchBar" role="tablist" aria-label="Choose branch">
+        <button class="branchTab is-active" type="button" data-branch="southbank" role="tab" aria-selected="true">
+          Southbank
+          <span class="branchHint"></span>
+        </button>
+
+        <button class="branchTab" type="button" data-branch="sunnybank" role="tab" aria-selected="false">
+          Sunnybank
+          <span class="branchHint"></span>
+        </button>
+      </div>
+
+      <div class="searchWrap">
+        <div class="search">
+          <div class="searchIcon">⌕</div>
+          <input id="searchInput" type="text" placeholder="Search meals… (e.g., laghman, kebab, salad)" />
+        </div>
+      </div>
+    </div>
+
+    <div class="filterRailWrap">
+      <button class="railBtn left" id="railLeft" type="button">‹</button>
+      <div class="filterRail" id="filterChips"></div>
+      <button class="railBtn right" id="railRight" type="button">›</button>
+      <div class="railFade left"></div>
+      <div class="railFade right"></div>
+    </div>
+
+    <div class="metaRow">
+      <div id="resultsText">Showing all meals</div>
+      <button class="clearBtn" id="clearBtn" type="button">Clear filters</button>
+    </div>
+
+    <div class="grid" id="menuGrid"></div>
+
+  </main>
+
+  <script src="../shared.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

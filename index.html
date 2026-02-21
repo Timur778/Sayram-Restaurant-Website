@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, viewport-fit=cover">
+    <title>Main Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fuzzy+Bubbles:wght@400;700&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <main class="page">
+        <section class="hero">
+            <header class="site-header">
+                <nav class="navbar">
+                <div class="left">
+                    <img class="logo" src="logoNoBg.png" alt="Sayram logo">
+                </div>
+
+                <!-- Burger button -->
+                <button class="burger" id="burger" type="button" aria-label="Open menu" aria-controls="nav-links" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <div class="right" id="nav-links">
+                    <a class="nav-link nav-link--primary" href="./Menu/menu.html">Menu</a>
+                    <a class="nav-link nav-link" href="#delivery">Order</a>
+                    <a class="nav-link" href="#gallery">Gallery</a>
+                    <a class="nav-link" href="#specials">Specials</a>
+                    <a class="nav-link" href="#contact">Contact Us</a>
+                    <a class="nav-link" href="#story">About Us</a>
+                </div>
+                </nav>
+            </header>
+
+            <div class="main-title">
+                <div class="hero-content">
+                <h1>Authentic. Hearty. Unforgettable.</h1>
+
+                <p class="hero-sub">
+                    Authentic Uyghur flavors — handmade daily, bold spices, real comfort food.
+                </p>
+
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="./Menu/menu.html">View Menu</a>
+                    <a class="btn btn-ghost" href="#visit">Reserve Table</a>
+                </div>
+            </div>
+
+            <a class="scroll-cue" href="#gallery" aria-label="Scroll to gallery">
+                <span class="chev">⌄</span>
+                <span class="txt">Explore</span>
+            </a>
+        </section>
+
+
+        <section class="gallery" id="gallery">
+            <h2 class="featured-text">Most Popular</h2>
+
+            <div class="carousel">
+                <button class="c-arrow c-left" aria-label="Previous">&#10094;</button>
+
+                <div class="c-track">
+                    <div class="c-card c-leftCard">
+                    <img class="c-img" id="img-left" src="./Menu/Assets/meals/classic-soup.jpg" alt="">
+                    </div>
+
+                    <div class="c-card c-centerCard">
+                    <img class="c-img" id="img-center" src="./Menu/Assets/meals/chicken-potato-stew.jpg" alt="">
+                    </div>
+
+                    <div class="c-card c-rightCard">
+                    <img class="c-img" id="img-right" src="./Menu/Assets/meals/dry-spicy-noodles.jpg" alt="">
+                    </div>
+                </div>
+
+                <button class="c-arrow c-right" aria-label="Next">&#10095;</button>
+
+                <div class="c-meta">
+                    <h3 id="food-title">Lagman</h3>
+                    <div class="c-badge" id="food-badge"></div>
+                    <p id="food-description">Traditional hand-pulled noodles with rich beef broth.</p>
+                    <span id="food-price">$18.90</span>
+                </div>
+
+                <div class="c-dots" id="dots"></div>
+            </div>
+        </section>
+
+        <!-- SPECIALS PREVIEW -->
+        <section class="specials" id="specials">
+        <div class="sec-head">
+            <h2 class="sec-title">Specials</h2>
+        </div>
+
+        <div class="specials-grid">
+            <article class="deal-card">
+                <span class="deal-badge limited">LIMITED</span>
+                <img src="./Menu/Assets/meals/mix-grill.jpg" alt="Mix Grill Special">
+
+                <div class="deal-content">
+                    <h3>Free Baklava on Mix Grill.</h3>
+                    <p>This weekend only.</p>
+                    <div class="deal-price">
+                    <span class="old">$57.50</span>
+                    <span class="new">$45.50</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="deal-card">
+                <span class="deal-badge limited">LIMITED</span>
+                <img src="./Menu/Assets/meals/sayram-family-platters.jpg" alt="Family Platter">
+
+                <div class="deal-content">
+                    <h3>Sayram Family Platter</h3>
+                    <p>Get 10% discount on Valentine's Day.</p>
+                    <div class="deal-price">
+                        <span class="old">$109.00</span>
+                        <span class="new">$99.00</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="deal-card">
+                <span class="deal-badge gold">BEST VALUE</span>
+                <img src="./Menu/Assets/meals/lunch-pide.jpg" alt="Lunch Pides">
+
+                <div class="deal-content">
+                    <h3>Lunch Pides</h3>
+                    <p>Choose cheese, sucuk, spinach, or chicken & mushroom — available at lunch</p>
+                    <div class="deal-price">
+                        <span class="old">$23.00</span>
+                        <span class="new">$18.99</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="deal-card">
+                <span class="deal-badge gold">BEST VALUE</span>
+                <img src="./Menu/Assets/meals/palov-special.jpg" alt="Plov Special">
+
+                <div class="deal-content">
+                    <h3>Plov + Ayran Combo</h3>
+                    <p>Classic rice dish + refreshing drink.</p>
+                    <div class="deal-price">
+                        <span class="old">$88.00</span>
+                        <span class="new">$78.00</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="deal-card">
+                <span class="deal-badge orange">HOT</span>
+                <img src="./Menu/Assets/meals/skewer-special.jpg" alt="Lamb Skewer Special">
+
+                <div class="deal-content">
+                    <h3>Charcoal Skewer</h3>
+                    <p>Juicy skewer grilled over charcoal, served with rice, fresh onion salad and warm bread.</p>
+                    <div class="deal-price">
+                        <span class="old">$24.00</span>
+                        <span class="new">$18.99</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="deal-card">
+                <span class="deal-badge orange">HOT</span>
+                <img src="./Menu/Assets/meals/burma-baklava-special.jpg" alt="Burma Baklava Special">
+
+                <div class="deal-content">
+                    <h3>Burma Baklava with Ice Cream</h3>
+                    <p>Get free ice cream when you order burma baklava</p>
+                    <div class="deal-price">
+                        <span class="old">$15.00</span>
+                        <span class="new">$12.00</span>
+                    </div>
+                </div>
+            </article>
+        </div>
+        </section>
+
+        <section class="delivery" id="delivery">
+            <div class="delivery-inner">
+                <span class="delivery-label">Order Delivery</span>
+                <h2 class="delivery-title">Get Sayram Delivered</h2>
+                <p class="delivery-sub">
+                Order through our trusted delivery partners. You’ll be redirected to their official ordering pages.
+                </p>
+
+                <div class="delivery-logos" aria-label="Delivery partners">
+                <a class="delivery-partner" href="https://www.ubereats.com/au/store/sayram/w-jQBerLT4uOE2LSI112CA?diningMode=PICKUP" target="_blank" rel="noopener noreferrer" aria-label="Order on Uber Eats">
+                    <img src="uber-eats.jpg" alt="Uber Eats">
+                </a>
+
+                <a class="delivery-partner" href="https://aus.hungrypanda.co/shop?shopId=974899504&brand=hungrypanda&channel_source=linkout&delivery_method=2&is_gfo=1&isRedirect=1&rwg_token=AFd1xnHap16u5FdkkIAeOFjP0YqIbRhKwrSoVPlt-A1EbR33Sze2Ewhzq1OASt-6cCG8PKALBlakNX5eMQdDPs9XGGQNSg68jA%3D%3D" target="_blank" rel="noopener noreferrer" aria-label="Order on HungryPanda">
+                    <img class="panda" src="hungrypanda.png" alt="HungryPanda">
+                </a>
+                </div>
+
+                <div class="delivery-notes">
+                <div class="d-note">
+                    <span class="d-strong">Fast pickup & delivery</span>
+                    <span class="d-muted">ETA and fees shown on partner apps.</span>
+                </div>
+                <div class="d-note">
+                    <span class="d-strong">Live menu & availability</span>
+                    <span class="d-muted">Items may vary by location and time.</span>
+                </div>
+                <div class="d-note">
+                    <span class="d-strong">All orders handled by partners</span>
+                    <span class="d-muted">Payments and support are via Uber/HungryPanda.</span>
+                </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- WHY SAYRAM -->
+        <section class="why" id="why">
+        <h2 class="sec-title">Why Sayram</h2>
+
+        <div class="why-grid">
+            <div class="why-card">
+                <div class="why-img">
+                    <img src="./Images/handmade.webp" alt="Handmade noodles">
+                </div>
+                <div class="why-content">
+                    <h3>Handmade, Daily</h3>
+                    <p>Fresh noodles, dumplings, and skewers prepared with care — not factory shortcuts.</p>
+                </div>
+            </div>
+
+            <div class="why-card">
+                <div class="why-img">
+                    <img src="./Images/authentic-flavor.webp" alt="Handmade noodles">
+                </div>
+                <div class="why-content">
+                    <h3>Authentic Uyghur Flavor</h3>
+                    <p>Traditional spices, real technique, and bold comfort food you’ll remember.</p>
+                </div>
+            </div>
+
+            <div class="why-card">
+                <div class="why-img">
+                    <img src="./Images/family-friendly.webp" alt="Handmade noodles">
+                </div>
+                <div class="why-content">
+                    <h3>Family-Friendly</h3>
+                    <p>Big portions, warm hospitality, and meals that work for groups.</p>
+                </div>
+            </div>
+
+            <div class="why-card">
+                <div class="why-img">
+                    <img src="./Images/Halal-logo1.jpg" alt="Handmade noodles">
+                </div>
+                <div class="why-content">
+                    <h3>Fully Halal Kitchen</h3>
+                    <p>Every ingredient meets halal standards — no exceptions.</p>
+                </div>
+            </div>
+        </div>
+        </section>
+
+        <section class="story" id="story">
+            <div class="story-container">
+
+                <div class="story-content">
+                <span class="story-label">Our Story</span>
+                <h2>From Tradition to Your Table</h2>
+
+                <p>
+                    Sayram was built on heritage, family recipes, and a passion for
+                    authentic Uyghur and Turkish cuisine. Every dish carries
+                    generations of flavor — handmade, slow-cooked, and prepared
+                    with heart.
+                </p>
+
+                <p>
+                    What started as a dream to bring real taste from Central Asia
+                    has grown into a warm space where friends gather, families
+                    celebrate, and guests experience something unforgettable.
+                </p>
+
+                <div class="story-image">
+                    <img src="./Images/our-story.webp" alt="Handmade noodles at Sayram">
+                </div>
+
+                <a href="#" class="story-btn">Discover More</a>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="visit" id="visit">
+            <div class="visit-container">
+
+                <div class="visit-header">
+                <span class="visit-label">Visit Us</span>
+                <h2>Find Sayram Near You</h2>
+                <p>Join us at one of our locations and experience authentic flavors crafted with tradition and passion.</p>
+                </div>
+
+                <div class="visit-grid">
+
+                <!-- Southbank -->
+                <div class="visit-card">
+                    <div class="visit-img">
+                        <img src="./Images/southbank.webp" alt="Sayram Southbank location">
+                        <span class="visit-pill visit-pill--rotate"
+                                data-badges="Signature Dining|Chef’s Favorites|Evening Ambience|Riverside Nights|Slow-Cooked Classics">
+                            Signature Dining
+                        </span>
+                    </div>
+
+                    <div class="visit-info">
+                        <h3 class="visit-title">Southbank</h3>
+                        <p class="visit-sub">Next to Gongcha</p>
+
+                        <address class="visit-address">
+                        199 Grey St<br>
+                        South Brisbane QLD 4101
+                        </address>
+
+                        <div class="visit-hours">
+                        <div class="row"><span>Mon–Thu</span><span>11:00 AM – 9:00 PM</span></div>
+                        <div class="row"><span>Fri–Sun</span><span>11:00 AM – 9:30 PM</span></div>
+                        </div>
+
+                        <div class="visit-actions">
+                        <a class="visit-btn primary" href="https://maps.app.goo.gl/YXqkWBHCw8YHEAji8">Google Maps</a>
+                        <a class="visit-btn" href="https://maps.apple/p/uk-aezb2HK-_Mv">Apple Maps</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="visit-card">
+                    <div class="visit-img">
+                        <img src="./Images/sunnybank.webp" alt="Sayram Sunnybank location">
+                        <span class="visit-pill visit-pill--rotate"
+                                data-badges="Fast & Flavorful|Street-Style Classics|Crowd Favorite|Comfort in Every Bite|Daily Cravings">
+                            Fast & Flavorful
+                        </span>
+                    </div>
+
+                <!-- Sunnybank Plaza -->
+                 <div class="visit-info">
+                        <h3 class="visit-title">Sunnybank Plaza</h3>
+                        <p class="visit-sub">Food Court</p>
+
+                        <address class="visit-address">
+                        Sunnybank Plaza, Food Court<br>
+                        Sunnybank QLD
+                        </address>
+
+                        <div class="visit-hours">
+                        <div class="row"><span>Mon–Thu</span><span>10:30 AM – 8:30 PM</span></div>
+                        <div class="row"><span>Fri–Sun</span><span>10:30 AM – 9:30 PM</span></div>
+                        </div>
+
+                        <div class="visit-actions">
+                        <a class="visit-btn primary" href="https://maps.app.goo.gl/n9b2ePXgiBePdSMz6">Google Maps</a>
+                        <a class="visit-btn" href="https://maps.apple/p/re-Njw0e5Cm~qW">Apple Maps</a>
+                        </div>
+                    </div>
+                </div>
+                
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" id="contact">
+        <div class="footer-inner">
+
+            <div class="footer-brand">
+            <img class="footer-logo" src="logoNoBg.png" alt="Sayram Uyghur Restaurant">
+            <p class="footer-tagline">Authentic Uyghur & Turkish cuisine — handcrafted, hearty, unforgettable.</p>
+
+            <div class="footer-socials" aria-label="Social links">
+                <a class="social ig" href="https://www.instagram.com/sayrambne/?hl=en" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a class="social tt" href="https://www.tiktok.com/@sayramrestaurant" aria-label="TikTok">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+
+                <a class="social gr" href="https://maps.app.goo.gl/DmmXZzcWPuCVJzft9" aria-label="Google Reviews">
+                    <i class="fa-brands fa-google"></i>
+                </a>
+            </div>
+
+            </div>
+
+            <div class="footer-col">
+            <h4>Explore</h4>
+            <a href="#gallery">Most Popular</a>
+            <a href="#specials">Specials</a>
+            <a href="#story">Our Story</a>
+            <a href="#visit">Visit Us</a>
+            </div>
+
+            <div class="footer-col">
+            <h4>Locations</h4>
+
+            <div class="footer-loc">
+                <span class="loc-title">Southbank</span>
+                <span class="loc-sub">199 Grey St, South Brisbane QLD</span>
+            </div>
+
+            <div class="footer-loc">
+                <span class="loc-title">Sunnybank Plaza</span>
+                <span class="loc-sub">Food Court, Sunnybank QLD</span>
+            </div>
+            </div>
+
+            <div class="footer-col">
+            <h4>Contact</h4>
+            <a href="tel:+61000000000">Call: +61 000 000 000</a>
+            <a href="mailto:hello@sayram.com">Email: hello@sayram.com</a>
+            <a href="#visit">Reserve a Table</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 Sayram — All rights reserved</span>
+            <span class="footer-dot">•</span>
+            <span>Designed with taste.</span>
+        </div>
+    </footer>
+    
+
+    <script src="script.js"></script>
+</body>
+</html>
